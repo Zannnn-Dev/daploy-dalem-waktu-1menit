@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dika Uploader - Upload files for free, no expired. Upload photos, videos, documents up to 30MB. Fast, secure, no ads.">
+    <meta name="keywords" content="dika uploader, upload files free, file uploader, upload photos free, upload videos, share files, file sharing">
+    <meta name="author" content="Dika Uploader">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    
+    <meta property="og:title" content="Dika Uploader - Upload Files Free Without Time Limits">
+    <meta property="og:description" content="Upload any file up to 30MB for free. Photos, videos, documents - no ads, no registration. Permanent download links.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cdn.dikamods.my.id/">
+    <meta property="og:image" content="https://raw.githubusercontent.com/NdikzDatabase/Database/main/Database/1756551697274-gdds6u.jpg">
+    <meta property="og:image:secure_url" content="https://raw.githubusercontent.com/NdikzDatabase/Database/main/Database/1756551697274-gdds6u.jpg">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dika Uploader - Free File Upload Service">
+    <meta property="og:site_name" content="Dika Uploader">
+    <meta property="og:locale" content="en_US">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dika Uploader - Upload Files Free">
+    <meta name="twitter:description" content="Upload files free up to 30MB. No ads, no time limits.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/NdikzDatabase/Database/main/Database/1756551697274-gdds6u.jpg">
+    <meta name="twitter:image:alt" content="Dika Uploader">
+    
+    <meta property="og:updated_time" content="2025-08-30T00:00:00Z">
+    <meta name="twitter:creator" content="@dikastecuu">
+    
+    
+    <link rel="icon" type="image/png" href="/imageicon.png">
+    <link rel="apple-touch-icon" href="/imageicon.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#000000">
+    <title>Dika Uploader - Upload Files Free Without Time Limits | 30MB</title>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Dika Uploader",
+        "description": "Upload files for free no expired up to 30MB. Supports all file types.",
+        "url": "https://cdn.dikamoda.my.id/",
+        "applicationCategory": "Utility",
+        "operatingSystem": "All",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Upload files up to 30MB",
+            "No time limits",
+            "No ads",
+            "No registration",
+            "All file types"
+        ],
+        "image": "https://raw.githubusercontent.com/NdikzDatabase/Database/main/Database/1756551697274-gdds6u.jpg"
+    }
+    </script>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#333;background:#fff}
+        .container{width:100%;max-width:100%;padding:0 15px;margin:0 auto}
+        @media(min-width:768px){.container{padding:0 20px}}
+        @media(min-width:1200px){.container{padding:0 30px}}
+
+        header{text-align:center;padding:20px 0;border-bottom:1px solid #eee;margin-bottom:20px}
+        header h1{font-size:1.8rem;margin-bottom:5px;color:#000}
+        header p{color:#666;font-size:0.9rem}
+        @media(min-width:768px){header{padding:30px 0;margin-bottom:30px}header h1{font-size:2.2rem}}
+
+        .upload-section{text-align:center;margin-bottom:30px}
+        .upload-btn{background:#000;color:#fff;border:none;padding:12px 24px;border-radius:6px;cursor:pointer;font-size:1rem;margin-bottom:15px;width:100%;max-width:300px;transition:all 0.2s}
+        .upload-btn:hover{background:#333;transform:translateY(-1px)}
+        .upload-btn:disabled{background:#ccc;cursor:not-allowed;transform:none}
+        @media(min-width:768px){.upload-btn{width:auto}}
+
+        .file-item{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid #e0e0e0;margin-bottom:8px;border-radius:6px;background:#fafafa}
+        .file-info{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
+        .file-details{min-width:0;flex:1}
+        .file-details h4{font-size:0.9rem;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .file-details p{font-size:0.8rem;color:#666}
+        .remove-btn{background:#dc3545;color:#fff;border:none;padding:6px 12px;border-radius:4px;cursor:pointer;font-size:0.8rem;flex-shrink:0}
+        .remove-btn:hover{background:#c82333}
+
+        .progress{margin:20px 0;width:100%}
+        .progress-bar{background:#f0f0f0;border-radius:10px;height:8px;overflow:hidden;margin-bottom:8px}
+        #progressFill{background:linear-gradient(90deg,#000,#333);height:100%;width:0%;transition:width 0.3s ease;border-radius:10px}
+        #progressText{font-size:0.9rem;color:#666;font-weight:500}
+
+        .result-item{background:#f8f9fa;padding:15px;border:1px solid #e0e0e0;border-radius:6px;margin-bottom:10px;text-align:left}
+        .result-item h4{margin-bottom:8px;color:#000}
+        .result-link{background:#fff;padding:10px;border:1px solid #ddd;border-radius:4px;font-family:monospace;word-break:break-all;margin:8px 0;font-size:0.8rem;overflow-x:auto}
+        .copy-btn{background:#28a745;color:#fff;border:none;padding:8px 16px;border-radius:4px;cursor:pointer;font-size:0.8rem;margin-top:5px}
+        .copy-btn:hover{background:#218838}
+
+        .info{margin-bottom:30px}
+        .info h2{color:#000;margin:25px 0 12px 0;font-size:1.2rem;font-weight:600}
+        .info p{color:#555;margin-bottom:15px;line-height:1.7}
+        @media(min-width:768px){.info h2{font-size:1.3rem}}
+
+        footer{border-top:1px solid #eee;padding:20px 0;text-align:center;margin-top:40px}
+        .footer-content{display:flex;flex-direction:column;align-items:center;gap:15px}
+        .footer-label{font-weight:600;margin-bottom:5px;font-size:0.9rem}
+        .channel-link{background:#25d366;color:#fff;text-decoration:none;padding:10px 20px;border-radius:25px;display:inline-block;font-weight:500;transition:all 0.2s}
+        .channel-link:hover{background:#128c7e;transform:translateY(-1px)}
+        .footer-logo{width:35px;height:35px;border-radius:50%}
+        .footer-disclaimer{font-size:0.8rem;color:#666;max-width:600px;line-height:1.5}
+
+        .error{background:#f8d7da;color:#721c24;padding:12px;border:1px solid #f5c6cb;border-radius:4px;margin:15px 0}
+        .warning{background:#fff3cd;color:#856404;padding:12px;border:1px solid #ffeaa7;border-radius:4px;margin:15px 0}
+
+        @media(max-width:767px){
+        .container{padding:0 10px}
+        header{padding:15px 0}
+        header h1{font-size:1.5rem}
+        .file-item{flex-direction:column;align-items:flex-start;gap:10px;padding:15px}
+        .file-info{width:100%}
+        .remove-btn{align-self:flex-end}
+        .footer-content{gap:20px}
+        .info h2{font-size:1.1rem;margin:20px 0 10px 0}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📁 Dika Uploader</h1>
+            <p>Upload Files Free Without Time Limits - Maximum 30MB</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <input type="file" id="fileInput" hidden>
+                <button class="upload-btn" id="selectBtn" onclick="selectFile()">
+                    Select File
+                </button>
+                <div id="fileList"></div>
+                <div id="progress" class="progress" style="display:none;">
+                    <div class="progress-bar">
+                        <div id="progressFill"></div>
+                    </div>
+                    <p id="progressText">Uploading...</p>
+                </div>
+                <div id="results"></div>
+            </section>
+
+            <section class="info">
+                <h2>How to Use Dika Uploader</h2>
+                <p>Click the 'Select File' button to choose a file from your device. After selection, click 'Upload' to send the file. Maximum file size is 30MB. For multiple files, upload them one by one.</p>
+
+                <h2>Dika Uploader Advantages</h2>
+                <p>This tool is created to help you share or backup files easily without complications and without expiration time limits. Completely free, with no hidden costs or annoying ads. Perfect for uploading personal documents, photos, videos, or any type of file.</p>
+
+                <h2>Supported File Types</h2>
+                <p>Dika Uploader supports all file types including images (JPEG, PNG, GIF, WebP), videos (MP4, AVI, MOV, MKV), audio (MP3, WAV, FLAC), documents (PDF, DOCX, TXT, XLSX), archives (ZIP, RAR, 7Z), and many more. There are no restrictions on file variety that can be uploaded, maximum 30MB per file.</p>
+
+                <h2>Speed and Reliability</h2>
+                <p>Enjoy fast upload experience with reliable service that ensures your files are processed securely. This tool is lightweight and optimized for maximum performance on all devices. No ads, no waiting time, just pure functionality with instant download links.</p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-channel">
+                    <p class="footer-label">Follow Our Channel</p>
+                    <a href="https://whatsapp.com/channel/0029Vae6RZx2Jl8CNqYqbW2g" target="_blank" class="channel-link">
+                        WhatsApp Channel
+                    </a>
+                </div>
+                
+                <div class="footer-brand">
+                    <img src="/imageicon.png" alt="Dika Uploader Logo" class="footer-logo">
+                </div>
+                
+                <div class="footer-disclaimer">
+                    <p><strong>Disclaimer:</strong> This is an independent service that is not affiliated. We provide tools for personal use according to fair use policy.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        let selectedFile = null;
+        let isUploading = false;
+        const MAX_FILE_SIZE = 30 * 1024 * 1024;
+
+        const $ = id => document.getElementById(id);
+        const fileInput = $('fileInput');
+        const fileList = $('fileList');
+        const progress = $('progress');
+        const progressFill = $('progressFill');
+        const progressText = $('progressText');
+        const results = $('results');
+        const selectBtn = $('selectBtn');
+
+        fileInput.addEventListener('change', e => {
+            if (e.target.files && e.target.files[0]) {
+                handleFileSelection(e.target.files[0]);
+            }
+        });
+
+        function selectFile() {
+            if (isUploading) return;
+            fileInput.click();
+        }
+
+        function handleFileSelection(file) {
+            if (file.size > MAX_FILE_SIZE) {
+                showError(`Your file exceeds 30MB (${formatBytes(file.size)}). Please select a smaller file.`);
+                fileInput.value = '';
+                return;
+            }
+
+            selectedFile = file;
+            renderFileInfo();
+            results.innerHTML = '';
+        }
+
+        function removeFile() {
+            selectedFile = null;
+            fileInput.value = '';
+            renderFileInfo();
+        }
+
+        function renderFileInfo() {
+            if (!selectedFile) {
+                fileList.innerHTML = '';
+                return;
+            }
+
+            const html = `
+                <div class="file-item">
+                    <div class="file-info">
+                        <div>${getFileIcon(selectedFile.type)}</div>
+                        <div class="file-details">
+                            <h4>${selectedFile.name}</h4>
+                            <p>${formatBytes(selectedFile.size)}</p>
+                        </div>
+                    </div>
+                    <button class="remove-btn" onclick="removeFile()">Remove</button>
+                </div>
+                <div style="text-align:center;padding:15px;">
+                    <button class="upload-btn" onclick="uploadFile()" ${isUploading ? 'disabled' : ''}>
+                        ${isUploading ? 'Uploading...' : 'Upload File'}
+                    </button>
+                </div>
+            `;
+            fileList.innerHTML = html;
+        }
+
+        function getFileIcon(type) {
+            if (type.startsWith('image/')) return '🖼️';
+            if (type.startsWith('video/')) return '🎥';
+            if (type.startsWith('audio/')) return '🎵';
+            if (type.includes('pdf')) return '📄';
+            if (type.includes('zip') || type.includes('rar')) return '📦';
+            return '📁';
+        }
+
+        function formatBytes(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        async function uploadFile() {
+            if (!selectedFile || isUploading) return;
+
+            if (selectedFile.size > MAX_FILE_SIZE) {
+                showError(`Your file exceeds 30MB (${formatBytes(selectedFile.size)}). Upload cancelled.`);
+                return;
+            }
+
+            isUploading = true;
+            updateUploadButton();
+
+            const formData = new FormData();
+            formData.append('files', selectedFile);
+
+            progress.style.display = 'block';
+            progressFill.style.width = '0%';
+            progressText.textContent = 'Preparing upload...';
+
+            const xhr = new XMLHttpRequest();
+
+            xhr.upload.onprogress = e => {
+                if (e.lengthComputable) {
+                    const percent = Math.min(Math.round((e.loaded / e.total) * 95), 95);
+                    progressFill.style.width = percent + '%';
+                    progressText.textContent = `Uploading... ${percent}%`;
+                }
+            };
+
+            xhr.onload = () => {
+                if (xhr.status === 200) {
+                    progressFill.style.width = '100%';
+                    progressText.textContent = 'Upload complete! 100%';
+                    setTimeout(() => {
+                        progress.style.display = 'none';
+                        try {
+                            const response = JSON.parse(xhr.responseText);
+                            showResults(response);
+                        } catch (e) {
+                            showError('Invalid response from server');
+                        }
+                        isUploading = false;
+                        updateUploadButton();
+                    }, 500);
+                } else {
+                    progress.style.display = 'none';
+                    showError('Upload failed. Please try again.');
+                    isUploading = false;
+                    updateUploadButton();
+                }
+            };
+
+            xhr.onerror = () => {
+                progress.style.display = 'none';
+                showError('Network error. Please check your connection.');
+                isUploading = false;
+                updateUploadButton();
+            };
+
+            xhr.open('POST', '/upload');
+            xhr.send(formData);
+        }
+
+        function updateUploadButton() {
+            const uploadBtn = fileList.querySelector('.upload-btn');
+            if (uploadBtn) {
+                uploadBtn.disabled = isUploading;
+                uploadBtn.textContent = isUploading ? 'Uploading...' : 'Upload File';
+            }
+            selectBtn.disabled = isUploading;
+            selectBtn.textContent = isUploading ? 'Uploading...' : 'Select File';
+        }
+
+        function showResults(response) {
+            if (response.success && response.files && response.files.length > 0) {
+                const file = response.files[0];
+                const html = `
+                    <div class="result-item">
+                        <h4>✅ ${file.filename} (${file.size})</h4>
+                        <div class="result-link">https://cdn.dikamods.my.id${file.url}</div>
+                        <button class="copy-btn" id="copyBtn0" onclick="copyLink('https://cdn.dikamods.my.id${file.url}', 0)" 
+                                style="background-color:#333;color:white;border:none;border-radius:4px;padding:6px 10px;font-size:14px;cursor:pointer;margin-left:10px;min-width:35px;height:30px;transition:all 0.3s ease;">
+                            📋
+                        </button>
+                    </div>
+                `;
+                results.innerHTML = html;
+                
+                selectedFile = null;
+                fileInput.value = '';
+                renderFileInfo();
+                
+                setTimeout(() => {
+                    showSuccess('File uploaded successfully! You can upload another file now.');
+                }, 500);
+            } else {
+                showError(response.error || 'Upload failed');
+            }
+        }
+
+        function showError(message) {
+            results.innerHTML = `<div class="error">${message}</div>`;
+        }
+
+        function showSuccess(message) {
+            const existingWarning = document.querySelector('.warning');
+            if (existingWarning) {
+                existingWarning.remove();
+            }
+            
+            const warningDiv = document.createElement('div');
+            warningDiv.className = 'warning';
+            warningDiv.innerHTML = message;
+            results.insertBefore(warningDiv, results.firstChild);
+            
+            setTimeout(() => {
+                if (warningDiv.parentNode) {
+                    warningDiv.remove();
+                }
+            }, 5000);
+        }
+
+        function copyLink(text, buttonIndex) {
+            const button = document.getElementById(`copyBtn${buttonIndex}`);
+
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showCopySuccess(button);
+                }).catch(() => {
+                    fallbackCopy(text, button);
+                });
+            } else {
+                fallbackCopy(text, button);
+            }
+        }
+
+        function fallbackCopy(text, button) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.left = '-999999px';
+            textarea.style.top = '-999999px';
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+
+            try {
+                document.execCommand('copy');
+                showCopySuccess(button);
+            } catch (err) {
+                console.error('Fallback copy failed:', err);
+            }
+
+            document.body.removeChild(textarea);
+        }
+
+        function showCopySuccess(button) {
+            const originalContent = button.innerHTML;
+            const originalStyle = button.style.cssText;
+
+            button.innerHTML = '✓';
+            button.style.cssText = 'background-color:#4CAF50;color:white;border:none;border-radius:4px;padding:6px 10px;font-size:14px;cursor:pointer;margin-left:10px;min-width:35px;height:30px;transition:all 0.3s ease;';
+
+            setTimeout(() => {
+                button.innerHTML = originalContent;
+                button.style.cssText = originalStyle;
+            }, 2000);
+        }
+
+        fileInput.addEventListener('change', function() {
+            this.removeAttribute('multiple');
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            fileInput.removeAttribute('multiple');
+            console.log('Dika Uploader initialized - Single file mode, 30MB limit');
+        });
+    </script>
+</body>
+</html>
